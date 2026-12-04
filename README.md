@@ -24,7 +24,7 @@ Q 版使用独立的伙伴目录，可以与原版同时安装。
 
 ## 高清角色原画
 
-| 版本 | 原始 PNG |
-| --- | --- |
-| Roger 户外版 | [845 × 1860](./artwork/roger-outdoor.png) |
-| Roger 户外 Q版 | [1104 × 1425](./artwork/roger-chibi.png) |
+| 版本 | 正面原画 | 三视图（正面、左侧面、背面） |
+| --- | --- | --- |
+| Roger 户外版 | [845 × 1860](./artwork/roger-outdoor.png) | [1536 × 1024](./artwork/roger-outdoor-three-views.png) |
+| Roger 户外 Q版 | [1104 × 1425](./artwork/roger-chibi.png) | [1536 × 1024](./artwork/roger-chibi-three-views.png) |
