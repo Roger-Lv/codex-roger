@@ -6,10 +6,25 @@
 
 [下载便携安装包](./codex-roger.zip)
 
+## Roger 户外 Q版
+
+Q 版使用独立的伙伴目录，可以与原版同时安装。
+
+![Roger 户外 Q版待机画面](./roger-chibi-preview.png)
+
+[下载 Q 版便携安装包](./codex-roger-chibi.zip)
+
 ## 安装
 
-1. 解压 ZIP，得到 `roger-outdoor` 文件夹。
+1. 解压 ZIP，得到 `roger-outdoor`（原版）或 `roger-chibi`（Q 版）文件夹。
 2. 把整个文件夹放到 Codex 的自定义智能伙伴目录。macOS 默认为 `~/.codex/pets/`，Windows 默认为 `%USERPROFILE%\.codex\pets\`。如果配置了 `CODEX_HOME`，使用该目录下的 `pets`。
-3. 在 Codex 桌面应用的「设置 → 智能伙伴」中刷新列表，选择 **Roger 户外版**。
+3. 在 Codex 桌面应用的「设置 → 智能伙伴」中刷新列表，选择 **Roger 户外版** 或 **Roger 户外 Q版**。
 
-安装完成后，清单位于 `pets/roger-outdoor/pet.json`。
+安装完成后，原版的清单位于 `pets/roger-outdoor/pet.json`，Q 版位于 `pets/roger-chibi/pet.json`。
+
+## 高清角色原画
+
+| 版本 | 原始 PNG |
+| --- | --- |
+| Roger 户外版 | [845 × 1860](./artwork/roger-outdoor.png) |
+| Roger 户外 Q版 | [1104 × 1425](./artwork/roger-chibi.png) |
