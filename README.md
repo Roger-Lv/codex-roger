@@ -32,3 +32,5 @@ Q 版使用独立的伙伴目录，可以与原版同时安装。
 ## CC 与 Roger 的双人 3D 演出
 
 [查看 Godot 演出、动态对照及 Blender 模型](3d/fieldlight/README.md)
+
+[双人奔跑、急停转身与面部特写：Godot 实录、模型与表情及碰撞验收](3d/ridgeline/README.md)

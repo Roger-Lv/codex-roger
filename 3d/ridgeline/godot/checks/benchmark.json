@@ -1,0 +1,1 @@
+{"backend":"metal","frames":1734,"gpu":"Apple M4 (Apple9)","gpu_p50_ms":0.0,"mean_fps":123.82629242086,"median_draws":324.0,"median_render_primitives":1472250.0,"p50_ms":8.084,"p95_ms":8.765,"pixels":"(1920.0, 1080.0)","wide_lod":true}

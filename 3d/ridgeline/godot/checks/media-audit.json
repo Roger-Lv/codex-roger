@@ -1,0 +1,30 @@
+{
+  "performance": {
+    "frames": 420,
+    "fps": 30.0,
+    "size": [
+      1920,
+      1080
+    ],
+    "seconds": 14.0
+  },
+  "secondary_comparison": {
+    "frames": 220,
+    "fps": 30.0,
+    "size": [
+      1600,
+      800
+    ],
+    "seconds": 7.333333333333333
+  },
+  "fraction_of_centre_crop_pixels_changed_by_at_least_12_srgb_levels": [
+    {
+      "median": 0.05196467740715528,
+      "max": 0.09715793056501021
+    },
+    {
+      "median": 0.006317600786627336,
+      "max": 0.02832047500189093
+    }
+  ]
+}

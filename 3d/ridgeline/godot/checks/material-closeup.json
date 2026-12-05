@@ -1,0 +1,24 @@
+{
+  "CC": {
+    "time_seconds": 8.73,
+    "crop_x0_y0_x1_y1": [
+      755,
+      670,
+      1005,
+      810
+    ],
+    "mean_srgb_levels": 1.14724,
+    "fraction_pixels_gt4": 0.043
+  },
+  "Roger": {
+    "time_seconds": 11.49,
+    "crop_x0_y0_x1_y1": [
+      916,
+      626,
+      1187,
+      778
+    ],
+    "mean_srgb_levels": 0.74117,
+    "fraction_pixels_gt4": 0.0286949
+  }
+}

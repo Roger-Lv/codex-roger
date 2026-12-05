@@ -1,0 +1,62 @@
+{
+  "0020": {
+    "mean_srgb_levels": 0.09539,
+    "fraction_pixels_gt4": 0.0053723
+  },
+  "0128": {
+    "mean_srgb_levels": 0.15551,
+    "fraction_pixels_gt4": 0.0068051
+  },
+  "0290": {
+    "mean_srgb_levels": 0.1066,
+    "fraction_pixels_gt4": 0.0060055
+  },
+  "0429": {
+    "mean_srgb_levels": 0.08411,
+    "fraction_pixels_gt4": 0.0044025
+  },
+  "0477": {
+    "mean_srgb_levels": 0.08184,
+    "fraction_pixels_gt4": 0.0043938
+  },
+  "0540": {
+    "mean_srgb_levels": 0.04972,
+    "fraction_pixels_gt4": 0.0028125
+  },
+  "0588": {
+    "mean_srgb_levels": 0.06713,
+    "fraction_pixels_gt4": 0.0035624
+  },
+  "0686": {
+    "mean_srgb_levels": 0.1183,
+    "fraction_pixels_gt4": 0.0066686
+  },
+  "0775": {
+    "mean_srgb_levels": 0.0,
+    "fraction_pixels_gt4": 0.0
+  },
+  "0873": {
+    "mean_srgb_levels": 0.0,
+    "fraction_pixels_gt4": 0.0
+  },
+  "0915": {
+    "mean_srgb_levels": 0.0,
+    "fraction_pixels_gt4": 0.0
+  },
+  "1061": {
+    "mean_srgb_levels": 0.0,
+    "fraction_pixels_gt4": 0.0
+  },
+  "1149": {
+    "mean_srgb_levels": 0.0,
+    "fraction_pixels_gt4": 0.0
+  },
+  "1245": {
+    "mean_srgb_levels": 0.0,
+    "fraction_pixels_gt4": 0.0
+  },
+  "1365": {
+    "mean_srgb_levels": 0.0,
+    "fraction_pixels_gt4": 0.0
+  }
+}

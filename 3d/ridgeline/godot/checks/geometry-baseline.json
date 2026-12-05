@@ -1,0 +1,148 @@
+{
+  "CC": {
+    "height_m": 1.68546,
+    "width_m": 0.39743,
+    "head_mesh_height_m": 0.22446,
+    "shoulder_pivots_m": 0.27058,
+    "hip_pivots_m": 0.16604,
+    "upper_arm_m": 0.26559378791693294,
+    "forearm_m": 0.22330033074645242,
+    "thigh_m": 0.2862884207436481,
+    "shin_m": 0.493170470042521,
+    "source_mesh_vertices": 259731,
+    "triangles_source": 505202,
+    "face_vertices": 15970,
+    "face_basis_sha256": "df6c2610b274b2d50ee971515b3ba3605920aee47ff727a38edc2b027ae95b38",
+    "face_indices_sha256": "0acc3a52e8f53ed73765462155685ea78d37759062d5df8bacd5d05874f480d4",
+    "face_uv_sha256": "6c28f08e22739416ace77ab118e4824494c198d76106b7c068d80186afb8c727",
+    "face_regions": {
+      "mouth": {
+        "verts": 762,
+        "valence_4": 750,
+        "max_valence": 7
+      },
+      "eyes": {
+        "verts": 567,
+        "valence_4": 567,
+        "max_valence": 4
+      }
+    },
+    "eyes": {
+      "CC_Eyes_L": [
+        "b7aee97483e05427362bb286261e9c2c5b98e86bf58dddb8f9c1d5b5e59528a5",
+        "742769d7d4169a90dc0130e66dc98fb4ec34192e9ae092604cbc5fc93bb1eadf",
+        "69812c2009567920f163ca9c557f22e048351bbc39626476cac8859cfcaca240"
+      ],
+      "CC_Eyes_R": [
+        "fd9e34fab09b6d7fe4f4a69c4523e8c102a59ca1d3e42b193e2679b1f80662a8",
+        "742769d7d4169a90dc0130e66dc98fb4ec34192e9ae092604cbc5fc93bb1eadf",
+        "69812c2009567920f163ca9c557f22e048351bbc39626476cac8859cfcaca240"
+      ]
+    },
+    "shape_names": {
+      "CC_Face": [
+        "BrowUpL",
+        "BrowKnitL",
+        "BrowUpR",
+        "BrowKnitR",
+        "CheekRaiseL",
+        "CheekRaiseR",
+        "SmileR",
+        "SmileL",
+        "LipRound",
+        "JawOpen"
+      ],
+      "CC_Eyes_L": [
+        "LookLeft",
+        "LookRight",
+        "LookUp",
+        "LookDown",
+        "BlinkL",
+        "CheekRaiseL"
+      ],
+      "CC_Eyes_R": [
+        "LookLeft",
+        "LookRight",
+        "LookUp",
+        "LookDown",
+        "BlinkR",
+        "CheekRaiseR"
+      ]
+    },
+    "bones": 42,
+    "nodes_modifiers": 0
+  },
+  "Roger": {
+    "height_m": 1.81018,
+    "width_m": 0.55875,
+    "head_mesh_height_m": 0.18419,
+    "shoulder_pivots_m": 0.3117,
+    "hip_pivots_m": 0.19127,
+    "upper_arm_m": 0.2578912148414354,
+    "forearm_m": 0.2230382249769929,
+    "thigh_m": 0.32333918380565546,
+    "shin_m": 0.44805493590859186,
+    "source_mesh_vertices": 118168,
+    "triangles_source": 224460,
+    "face_vertices": 16024,
+    "face_basis_sha256": "7cfb7cbe49c7664767fa12c8d56e2b13aa2f55be3d0065d3a382b5381d893690",
+    "face_indices_sha256": "08fe45d4094907e82597c436452fecead77da67b99a652cc33a9b9be3f6c3f64",
+    "face_uv_sha256": "8ba28b5717b507582c26f250ca39e02261eae367e3588320f7a2df71f32bf049",
+    "face_regions": {
+      "mouth": {
+        "verts": 1107,
+        "valence_4": 1095,
+        "max_valence": 7
+      },
+      "eyes": {
+        "verts": 853,
+        "valence_4": 853,
+        "max_valence": 4
+      }
+    },
+    "eyes": {
+      "Roger_Eyes_L": [
+        "425d9b6abc6c7d9fe1ef613a7288e654125420262ea3f34aa07f0b761dd9f1a1",
+        "0c45c17ab8c4d0835482b855df16ee31d474a48bd800091f209b54c6b0245281",
+        "63611dfd02345fa017d2c0a2ab0a4bc34036a2994b36b10f9224a2865e0feb22"
+      ],
+      "Roger_Eyes_R": [
+        "c704a5c40d0af59d1bb869283fa5951f0ed252fde291b0e97d8e0b3d4ef54472",
+        "0c45c17ab8c4d0835482b855df16ee31d474a48bd800091f209b54c6b0245281",
+        "63611dfd02345fa017d2c0a2ab0a4bc34036a2994b36b10f9224a2865e0feb22"
+      ]
+    },
+    "shape_names": {
+      "Roger_Face": [
+        "BrowUpL",
+        "BrowUpR",
+        "BrowKnitR",
+        "BrowKnitL",
+        "CheekRaiseR",
+        "CheekRaiseL",
+        "SmileR",
+        "SmileL",
+        "LipRound",
+        "JawOpen"
+      ],
+      "Roger_Eyes_L": [
+        "LookLeft",
+        "LookRight",
+        "LookUp",
+        "LookDown",
+        "BlinkL",
+        "CheekRaiseL"
+      ],
+      "Roger_Eyes_R": [
+        "LookLeft",
+        "LookRight",
+        "LookUp",
+        "LookDown",
+        "BlinkR",
+        "CheekRaiseR"
+      ]
+    },
+    "bones": 29,
+    "nodes_modifiers": 0
+  }
+}

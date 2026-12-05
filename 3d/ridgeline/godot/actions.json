@@ -1,0 +1,53 @@
+{
+  "bilateral": {
+    "1": "Inner brow raise",
+    "2": "Outer brow raise",
+    "4": "Brow lower",
+    "5": "Upper lid raise",
+    "6": "Cheek raise",
+    "7": "Lid tighten",
+    "9": "Nose wrinkle",
+    "10": "Upper lip raise",
+    "11": "Nasolabial deepen",
+    "12": "Lip corner pull",
+    "13": "Sharp lip pull",
+    "14": "Dimple",
+    "15": "Lip corner lower",
+    "16": "Lower lip depress",
+    "20": "Lip stretch",
+    "38": "Nostril dilate",
+    "39": "Nostril compress",
+    "41": "Lid droop",
+    "42": "Lid slit",
+    "43": "Eye close",
+    "44": "Squint"
+  },
+  "central": {
+    "8": "Lips toward each other",
+    "37": "Lip wipe",
+    "40": "Sniff",
+    "17": "Chin raise",
+    "18": "Lip pucker",
+    "19": "Tongue show",
+    "21": "Neck tighten",
+    "22": "Lip funnel",
+    "23": "Lip tighten",
+    "24": "Lip press",
+    "25": "Lips part",
+    "26": "Jaw drop",
+    "27": "Mouth stretch",
+    "28": "Lip suck",
+    "29": "Jaw thrust",
+    "30": "Jaw sideways",
+    "31": "Jaw clench",
+    "32": "Lip bite",
+    "33": "Blow",
+    "34": "Cheek puff",
+    "35": "Cheek suck",
+    "36": "Tongue bulge"
+  },
+  "events": {
+    "45": "Blink pulse, bilateral AU43",
+    "46": "Wink pulse, single-sided AU43"
+  }
+}

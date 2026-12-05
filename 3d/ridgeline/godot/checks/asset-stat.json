@@ -1,0 +1,24 @@
+{
+  "CC": {
+    "render_vertices_with_dynamic_weight_above_008": {
+      "Cloth": 2305,
+      "Hair": 45073
+    },
+    "capsules": {
+      "Hair": 7,
+      "Cloth": 7
+    },
+    "triangles": 271294
+  },
+  "Roger": {
+    "render_vertices_with_dynamic_weight_above_008": {
+      "Cloth": 2426,
+      "Hair": 3837
+    },
+    "capsules": {
+      "Hair": 4,
+      "Cloth": 7
+    },
+    "triangles": 173084
+  }
+}

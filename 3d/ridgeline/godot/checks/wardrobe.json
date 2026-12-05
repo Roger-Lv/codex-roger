@@ -1,0 +1,107 @@
+[
+  {
+    "who": "CC",
+    "part": "白色卷袖衬衫",
+    "name": "Lauren Ralph Lauren · Rolled-Cuff Cotton Shirt",
+    "code": "336709 · White",
+    "url": "https://www.ralphlauren.com/women-clothing-shirts-blouses/rolled-cuff-cotton-shirt/336709.html",
+    "note": "官网列有白色棉布、双胸袋和可由纽扣固定的卷袖。模型按原画收紧腰线，保留弧形下摆。该商品页标为缺货。"
+  },
+  {
+    "who": "CC",
+    "part": "卡其短裤",
+    "name": "Gap · 4″ Downtown Khaki Shorts",
+    "code": "582943 · Sand Khaki Tan",
+    "url": "https://www.gap.com/browse/product.do?pid=5829430420801",
+    "note": "品牌页确认中腰直筒、弹力棉、前斜袋和后嵌线袋。本版按角色轮廓重建腰头与内裆，前袋口和压线绘入材质。裤口长度依照跑步与抬膝时需要的覆盖调整。"
+  },
+  {
+    "who": "CC",
+    "part": "黑色长靴",
+    "name": "Frye · Olivia Buckle Tall",
+    "code": "Black · Smooth leather",
+    "url": "https://www.thefryecompany.com/products/olivia-buckle-tall-black",
+    "note": "品牌页展示黑色光面皮革、长靴筒与搭扣。模型保留原画的软筒褶皱、侧向金属扣和独立鞋跟。"
+  },
+  {
+    "who": "CC",
+    "part": "长袜",
+    "name": "UNIQLO × Mame Kurogouchi · HEATTECH Knee-High Socks",
+    "code": "456057 · 01 Off White",
+    "url": "https://www.uniqlo.com/us/en/products/E456057-000/00",
+    "note": "官方历史商品页确认米白色罗纹及膝袜。模型中袜口露在靴筒上缘，露出高度按原画调整。"
+  },
+  {
+    "who": "CC",
+    "part": "眼镜",
+    "name": "Ray-Ban · Erika Optics",
+    "code": "RB7046 5364 · 51–18 · Matte Rubber Black",
+    "url": "https://www.ray-ban.com/usa/eyeglasses/RX7046%20FEMALE%20erika%20optics-rubber%20black/8053672357837",
+    "note": "官网确认哑黑圆框，镜片宽 51 mm、鼻梁宽 18 mm。模型为角色脸型重新配镜，镜圈、镜桥与镜腿分别建形。"
+  },
+  {
+    "who": "CC",
+    "part": "耳环",
+    "name": "Mejuri · Bold Small Hoops",
+    "code": "Sterling Silver · 925 银",
+    "url": "https://mejuri.com/sg/en/products/bold-small-hoops?Material=Sterling+Silver",
+    "note": "品牌页可核实银色小圈与 925 银材质。模型沿用原画较纤细的圈线，未按实物线径复刻。"
+  },
+  {
+    "who": "Roger",
+    "part": "冲锋衣",
+    "name": "Nike ACG · Misery Ridge Storm-FIT ADV GORE-TEX 3L",
+    "code": "IM4241-010 · Black / Black / Black / Summit White",
+    "url": "https://www.nike.com/t/acg-misery-ridge-mens-storm-fit-adv-gore-tex-3l-jacket-A0vqy0HH/IM4241-010",
+    "note": "角色仓库指定 ACG。官网核实三层外壳、可调兜帽、拉链和立体袖型。模型保留原画的高领与斜向袋口。"
+  },
+  {
+    "who": "Roger",
+    "part": "硬壳长裤",
+    "name": "Arc’teryx · Beta Pant Men’s",
+    "code": "Black · 男装",
+    "url": "https://arcteryx.com/us/en/shop/mens/beta-pant-0391",
+    "note": "角色仓库指定始祖鸟。官网确认黑色防水硬壳与四分之三长侧拉链。模型表现侧边开合线和膝部弯折。"
+  },
+  {
+    "who": "Roger",
+    "part": "银灰越野风格鞋",
+    "name": "Salomon · XT-6",
+    "code": "L49211400 · Lunar Rock / Ftw Silver / White",
+    "url": "https://www.salomon.com/en-gb/product/xt-6-lg4239/L49211400?sizeId=L49211400027",
+    "note": "角色仓库指定银色 Salomon。官网对应鞋款采用 Quicklace，属于 Sportstyle 系列。模型单独制作交叉鞋带和鞋底齿块。"
+  },
+  {
+    "who": "Roger",
+    "part": "黑白针织帽",
+    "name": "Dale of Norway · Garmisch Hat",
+    "code": "47971-F · Black White",
+    "url": "https://eu.daleofnorway.com/garmisch-unisex-hat-47971-f/",
+    "note": "官网确认黑白双色、双层美利奴羊毛和八瓣玫瑰纹。模型保留原画白底黑纹与帽沿字形，具体织花有差异。"
+  },
+  {
+    "who": "Roger",
+    "part": "26 L 背包",
+    "name": "Osprey · Hikelite 26",
+    "code": "26 L · Atlas Blue · S24 型录第 64 页",
+    "url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf#page=64",
+    "second": "https://www.osprey.com/hikelite-1?color=Cascade+Blue&size=O%2FS",
+    "note": "原设指定深蓝色 Osprey 26 L。2024 春季官方型录把 Atlas Blue 列在 Hikelite 26 名下，官网产品页另可核对侧压缩带。模型沿用原画较暗的蓝色。"
+  },
+  {
+    "who": "Roger",
+    "part": "运动相机",
+    "name": "DJI · Osmo Action 4",
+    "code": "裸机 70.5 × 44.2 × 32.8 mm",
+    "url": "https://www.dji.com/osmo-action-4/specs",
+    "note": "原设指定 DJI Action，具体代际未注明。模型按 Action 4 裸机长宽厚搭建，分开制作前屏、镜头圈和快拆件。"
+  },
+  {
+    "who": "Roger",
+    "part": "相机胸带",
+    "name": "DJI · Osmo Action Chest Strap Mount",
+    "code": "Osmo Action 系列胸带配件",
+    "url": "https://us.store.dji.com/products/osmo-action-chest-strap-mount",
+    "note": "DJI 商店展示胸带和可调拍摄角度的连接件。模型依原画位置放置相机，带路与扣件按角色胸廓简化。"
+  }
+]

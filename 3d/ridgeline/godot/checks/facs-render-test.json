@@ -1,0 +1,760 @@
+{
+  "CC": {
+    "neutral_repeat": {
+      "pixels_gt4": 0,
+      "pixels_gt12": 0,
+      "max_8bit": 0
+    },
+    "channels": {
+      "AU01_L": {
+        "pixels_gt4": 1337,
+        "pixels_gt12": 796,
+        "max_8bit": 182
+      },
+      "AU01_R": {
+        "pixels_gt4": 1770,
+        "pixels_gt12": 808,
+        "max_8bit": 168
+      },
+      "AU02_L": {
+        "pixels_gt4": 1277,
+        "pixels_gt12": 842,
+        "max_8bit": 180
+      },
+      "AU02_R": {
+        "pixels_gt4": 1991,
+        "pixels_gt12": 1415,
+        "max_8bit": 190
+      },
+      "AU04_L": {
+        "pixels_gt4": 1443,
+        "pixels_gt12": 831,
+        "max_8bit": 173
+      },
+      "AU04_R": {
+        "pixels_gt4": 2286,
+        "pixels_gt12": 1376,
+        "max_8bit": 177
+      },
+      "AU05_L": {
+        "pixels_gt4": 771,
+        "pixels_gt12": 490,
+        "max_8bit": 248
+      },
+      "AU05_R": {
+        "pixels_gt4": 1321,
+        "pixels_gt12": 743,
+        "max_8bit": 255
+      },
+      "AU06_L": {
+        "pixels_gt4": 1420,
+        "pixels_gt12": 674,
+        "max_8bit": 167
+      },
+      "AU06_R": {
+        "pixels_gt4": 2049,
+        "pixels_gt12": 1197,
+        "max_8bit": 246
+      },
+      "AU07_L": {
+        "pixels_gt4": 1175,
+        "pixels_gt12": 866,
+        "max_8bit": 250
+      },
+      "AU07_R": {
+        "pixels_gt4": 1268,
+        "pixels_gt12": 938,
+        "max_8bit": 246
+      },
+      "AU08": {
+        "pixels_gt4": 933,
+        "pixels_gt12": 498,
+        "max_8bit": 100
+      },
+      "AU09_L": {
+        "pixels_gt4": 778,
+        "pixels_gt12": 181,
+        "max_8bit": 153
+      },
+      "AU09_R": {
+        "pixels_gt4": 923,
+        "pixels_gt12": 235,
+        "max_8bit": 129
+      },
+      "AU10_L": {
+        "pixels_gt4": 744,
+        "pixels_gt12": 452,
+        "max_8bit": 175
+      },
+      "AU10_R": {
+        "pixels_gt4": 916,
+        "pixels_gt12": 505,
+        "max_8bit": 177
+      },
+      "AU11_L": {
+        "pixels_gt4": 582,
+        "pixels_gt12": 233,
+        "max_8bit": 107
+      },
+      "AU11_R": {
+        "pixels_gt4": 679,
+        "pixels_gt12": 227,
+        "max_8bit": 74
+      },
+      "AU12_L": {
+        "pixels_gt4": 1871,
+        "pixels_gt12": 806,
+        "max_8bit": 136
+      },
+      "AU12_R": {
+        "pixels_gt4": 2216,
+        "pixels_gt12": 1047,
+        "max_8bit": 142
+      },
+      "AU13_L": {
+        "pixels_gt4": 1338,
+        "pixels_gt12": 512,
+        "max_8bit": 120
+      },
+      "AU13_R": {
+        "pixels_gt4": 1552,
+        "pixels_gt12": 635,
+        "max_8bit": 152
+      },
+      "AU14_L": {
+        "pixels_gt4": 481,
+        "pixels_gt12": 239,
+        "max_8bit": 82
+      },
+      "AU14_R": {
+        "pixels_gt4": 463,
+        "pixels_gt12": 195,
+        "max_8bit": 68
+      },
+      "AU15_L": {
+        "pixels_gt4": 979,
+        "pixels_gt12": 452,
+        "max_8bit": 129
+      },
+      "AU15_R": {
+        "pixels_gt4": 1229,
+        "pixels_gt12": 560,
+        "max_8bit": 132
+      },
+      "AU16_L": {
+        "pixels_gt4": 653,
+        "pixels_gt12": 357,
+        "max_8bit": 217
+      },
+      "AU16_R": {
+        "pixels_gt4": 641,
+        "pixels_gt12": 364,
+        "max_8bit": 203
+      },
+      "AU17": {
+        "pixels_gt4": 1724,
+        "pixels_gt12": 657,
+        "max_8bit": 200
+      },
+      "AU18": {
+        "pixels_gt4": 3279,
+        "pixels_gt12": 1259,
+        "max_8bit": 236
+      },
+      "AU19": {
+        "pixels_gt4": 2792,
+        "pixels_gt12": 1967,
+        "max_8bit": 231
+      },
+      "AU20_L": {
+        "pixels_gt4": 825,
+        "pixels_gt12": 344,
+        "max_8bit": 146
+      },
+      "AU20_R": {
+        "pixels_gt4": 992,
+        "pixels_gt12": 385,
+        "max_8bit": 132
+      },
+      "AU21": {
+        "pixels_gt4": 1699,
+        "pixels_gt12": 826,
+        "max_8bit": 111
+      },
+      "AU22": {
+        "pixels_gt4": 1233,
+        "pixels_gt12": 679,
+        "max_8bit": 210
+      },
+      "AU23": {
+        "pixels_gt4": 866,
+        "pixels_gt12": 402,
+        "max_8bit": 93
+      },
+      "AU24": {
+        "pixels_gt4": 797,
+        "pixels_gt12": 437,
+        "max_8bit": 92
+      },
+      "AU25": {
+        "pixels_gt4": 803,
+        "pixels_gt12": 500,
+        "max_8bit": 210
+      },
+      "AU26": {
+        "pixels_gt4": 2917,
+        "pixels_gt12": 2270,
+        "max_8bit": 255
+      },
+      "AU27": {
+        "pixels_gt4": 3475,
+        "pixels_gt12": 2719,
+        "max_8bit": 251
+      },
+      "AU28": {
+        "pixels_gt4": 1019,
+        "pixels_gt12": 467,
+        "max_8bit": 101
+      },
+      "AU29": {
+        "pixels_gt4": 2326,
+        "pixels_gt12": 1332,
+        "max_8bit": 210
+      },
+      "AU30": {
+        "pixels_gt4": 3140,
+        "pixels_gt12": 1555,
+        "max_8bit": 235
+      },
+      "AU31": {
+        "pixels_gt4": 1426,
+        "pixels_gt12": 494,
+        "max_8bit": 218
+      },
+      "AU32": {
+        "pixels_gt4": 841,
+        "pixels_gt12": 437,
+        "max_8bit": 83
+      },
+      "AU33": {
+        "pixels_gt4": 926,
+        "pixels_gt12": 449,
+        "max_8bit": 203
+      },
+      "AU34": {
+        "pixels_gt4": 2753,
+        "pixels_gt12": 959,
+        "max_8bit": 237
+      },
+      "AU35": {
+        "pixels_gt4": 2141,
+        "pixels_gt12": 750,
+        "max_8bit": 238
+      },
+      "AU36": {
+        "pixels_gt4": 571,
+        "pixels_gt12": 232,
+        "max_8bit": 113
+      },
+      "AU37": {
+        "pixels_gt4": 1025,
+        "pixels_gt12": 576,
+        "max_8bit": 195
+      },
+      "AU38_L": {
+        "pixels_gt4": 76,
+        "pixels_gt12": 14,
+        "max_8bit": 26
+      },
+      "AU38_R": {
+        "pixels_gt4": 89,
+        "pixels_gt12": 19,
+        "max_8bit": 56
+      },
+      "AU39_L": {
+        "pixels_gt4": 62,
+        "pixels_gt12": 9,
+        "max_8bit": 23
+      },
+      "AU39_R": {
+        "pixels_gt4": 79,
+        "pixels_gt12": 12,
+        "max_8bit": 45
+      },
+      "AU40": {
+        "pixels_gt4": 732,
+        "pixels_gt12": 193,
+        "max_8bit": 156
+      },
+      "AU41_L": {
+        "pixels_gt4": 909,
+        "pixels_gt12": 792,
+        "max_8bit": 248
+      },
+      "AU41_R": {
+        "pixels_gt4": 1157,
+        "pixels_gt12": 1036,
+        "max_8bit": 250
+      },
+      "AU42_L": {
+        "pixels_gt4": 905,
+        "pixels_gt12": 815,
+        "max_8bit": 248
+      },
+      "AU42_R": {
+        "pixels_gt4": 1162,
+        "pixels_gt12": 1068,
+        "max_8bit": 251
+      },
+      "AU43_L": {
+        "pixels_gt4": 915,
+        "pixels_gt12": 840,
+        "max_8bit": 250
+      },
+      "AU43_R": {
+        "pixels_gt4": 1165,
+        "pixels_gt12": 1094,
+        "max_8bit": 249
+      },
+      "AU44_L": {
+        "pixels_gt4": 1342,
+        "pixels_gt12": 1020,
+        "max_8bit": 249
+      },
+      "AU44_R": {
+        "pixels_gt4": 1442,
+        "pixels_gt12": 1106,
+        "max_8bit": 246
+      },
+      "AU45": {
+        "pixels_gt4": 2080,
+        "pixels_gt12": 1934,
+        "max_8bit": 250
+      },
+      "AU46_L": {
+        "pixels_gt4": 915,
+        "pixels_gt12": 840,
+        "max_8bit": 250
+      },
+      "AU46_R": {
+        "pixels_gt4": 1165,
+        "pixels_gt12": 1094,
+        "max_8bit": 249
+      },
+      "FixNoseCheek": {
+        "pixels_gt4": 11,
+        "pixels_gt12": 0,
+        "max_8bit": 10
+      },
+      "FixSmileJaw": {
+        "pixels_gt4": 560,
+        "pixels_gt12": 334,
+        "max_8bit": 110
+      },
+      "JawSideOpposite": {
+        "pixels_gt4": 3217,
+        "pixels_gt12": 1632,
+        "max_8bit": 236
+      },
+      "LookDown": {
+        "pixels_gt4": 1464,
+        "pixels_gt12": 1060,
+        "max_8bit": 251
+      },
+      "LookLeft": {
+        "pixels_gt4": 1712,
+        "pixels_gt12": 1329,
+        "max_8bit": 230
+      },
+      "LookRight": {
+        "pixels_gt4": 1744,
+        "pixels_gt12": 1387,
+        "max_8bit": 229
+      },
+      "LookUp": {
+        "pixels_gt4": 1480,
+        "pixels_gt12": 1126,
+        "max_8bit": 251
+      }
+    }
+  },
+  "Roger": {
+    "neutral_repeat": {
+      "pixels_gt4": 0,
+      "pixels_gt12": 0,
+      "max_8bit": 0
+    },
+    "channels": {
+      "AU01_L": {
+        "pixels_gt4": 3473,
+        "pixels_gt12": 2337,
+        "max_8bit": 211
+      },
+      "AU01_R": {
+        "pixels_gt4": 3264,
+        "pixels_gt12": 2060,
+        "max_8bit": 199
+      },
+      "AU02_L": {
+        "pixels_gt4": 2554,
+        "pixels_gt12": 1497,
+        "max_8bit": 197
+      },
+      "AU02_R": {
+        "pixels_gt4": 2513,
+        "pixels_gt12": 1413,
+        "max_8bit": 192
+      },
+      "AU04_L": {
+        "pixels_gt4": 3480,
+        "pixels_gt12": 2142,
+        "max_8bit": 206
+      },
+      "AU04_R": {
+        "pixels_gt4": 3891,
+        "pixels_gt12": 2328,
+        "max_8bit": 215
+      },
+      "AU05_L": {
+        "pixels_gt4": 1458,
+        "pixels_gt12": 982,
+        "max_8bit": 242
+      },
+      "AU05_R": {
+        "pixels_gt4": 1273,
+        "pixels_gt12": 709,
+        "max_8bit": 227
+      },
+      "AU06_L": {
+        "pixels_gt4": 3210,
+        "pixels_gt12": 1303,
+        "max_8bit": 178
+      },
+      "AU06_R": {
+        "pixels_gt4": 2972,
+        "pixels_gt12": 1359,
+        "max_8bit": 205
+      },
+      "AU07_L": {
+        "pixels_gt4": 1662,
+        "pixels_gt12": 1105,
+        "max_8bit": 219
+      },
+      "AU07_R": {
+        "pixels_gt4": 1324,
+        "pixels_gt12": 899,
+        "max_8bit": 220
+      },
+      "AU08": {
+        "pixels_gt4": 1587,
+        "pixels_gt12": 816,
+        "max_8bit": 178
+      },
+      "AU09_L": {
+        "pixels_gt4": 1897,
+        "pixels_gt12": 573,
+        "max_8bit": 198
+      },
+      "AU09_R": {
+        "pixels_gt4": 1718,
+        "pixels_gt12": 555,
+        "max_8bit": 161
+      },
+      "AU10_L": {
+        "pixels_gt4": 1650,
+        "pixels_gt12": 848,
+        "max_8bit": 187
+      },
+      "AU10_R": {
+        "pixels_gt4": 1635,
+        "pixels_gt12": 835,
+        "max_8bit": 180
+      },
+      "AU11_L": {
+        "pixels_gt4": 1383,
+        "pixels_gt12": 513,
+        "max_8bit": 192
+      },
+      "AU11_R": {
+        "pixels_gt4": 1263,
+        "pixels_gt12": 473,
+        "max_8bit": 191
+      },
+      "AU12_L": {
+        "pixels_gt4": 3817,
+        "pixels_gt12": 1753,
+        "max_8bit": 189
+      },
+      "AU12_R": {
+        "pixels_gt4": 3711,
+        "pixels_gt12": 1672,
+        "max_8bit": 185
+      },
+      "AU13_L": {
+        "pixels_gt4": 2453,
+        "pixels_gt12": 867,
+        "max_8bit": 173
+      },
+      "AU13_R": {
+        "pixels_gt4": 2137,
+        "pixels_gt12": 847,
+        "max_8bit": 207
+      },
+      "AU14_L": {
+        "pixels_gt4": 755,
+        "pixels_gt12": 320,
+        "max_8bit": 133
+      },
+      "AU14_R": {
+        "pixels_gt4": 667,
+        "pixels_gt12": 267,
+        "max_8bit": 142
+      },
+      "AU15_L": {
+        "pixels_gt4": 1777,
+        "pixels_gt12": 804,
+        "max_8bit": 179
+      },
+      "AU15_R": {
+        "pixels_gt4": 1537,
+        "pixels_gt12": 714,
+        "max_8bit": 224
+      },
+      "AU16_L": {
+        "pixels_gt4": 1205,
+        "pixels_gt12": 665,
+        "max_8bit": 215
+      },
+      "AU16_R": {
+        "pixels_gt4": 1064,
+        "pixels_gt12": 604,
+        "max_8bit": 198
+      },
+      "AU17": {
+        "pixels_gt4": 1955,
+        "pixels_gt12": 1072,
+        "max_8bit": 145
+      },
+      "AU18": {
+        "pixels_gt4": 4601,
+        "pixels_gt12": 1647,
+        "max_8bit": 206
+      },
+      "AU19": {
+        "pixels_gt4": 2814,
+        "pixels_gt12": 2031,
+        "max_8bit": 229
+      },
+      "AU20_L": {
+        "pixels_gt4": 1357,
+        "pixels_gt12": 483,
+        "max_8bit": 172
+      },
+      "AU20_R": {
+        "pixels_gt4": 1251,
+        "pixels_gt12": 471,
+        "max_8bit": 226
+      },
+      "AU21": {
+        "pixels_gt4": 1900,
+        "pixels_gt12": 797,
+        "max_8bit": 130
+      },
+      "AU22": {
+        "pixels_gt4": 1952,
+        "pixels_gt12": 1151,
+        "max_8bit": 157
+      },
+      "AU23": {
+        "pixels_gt4": 1355,
+        "pixels_gt12": 699,
+        "max_8bit": 106
+      },
+      "AU24": {
+        "pixels_gt4": 1328,
+        "pixels_gt12": 696,
+        "max_8bit": 143
+      },
+      "AU25": {
+        "pixels_gt4": 1347,
+        "pixels_gt12": 829,
+        "max_8bit": 195
+      },
+      "AU26": {
+        "pixels_gt4": 3460,
+        "pixels_gt12": 3036,
+        "max_8bit": 244
+      },
+      "AU27": {
+        "pixels_gt4": 4260,
+        "pixels_gt12": 3611,
+        "max_8bit": 235
+      },
+      "AU28": {
+        "pixels_gt4": 1339,
+        "pixels_gt12": 589,
+        "max_8bit": 160
+      },
+      "AU29": {
+        "pixels_gt4": 2377,
+        "pixels_gt12": 1169,
+        "max_8bit": 159
+      },
+      "AU30": {
+        "pixels_gt4": 3977,
+        "pixels_gt12": 1892,
+        "max_8bit": 219
+      },
+      "AU31": {
+        "pixels_gt4": 3034,
+        "pixels_gt12": 902,
+        "max_8bit": 200
+      },
+      "AU32": {
+        "pixels_gt4": 1331,
+        "pixels_gt12": 702,
+        "max_8bit": 146
+      },
+      "AU33": {
+        "pixels_gt4": 1735,
+        "pixels_gt12": 763,
+        "max_8bit": 140
+      },
+      "AU34": {
+        "pixels_gt4": 5131,
+        "pixels_gt12": 1942,
+        "max_8bit": 218
+      },
+      "AU35": {
+        "pixels_gt4": 4231,
+        "pixels_gt12": 1599,
+        "max_8bit": 223
+      },
+      "AU36": {
+        "pixels_gt4": 725,
+        "pixels_gt12": 340,
+        "max_8bit": 129
+      },
+      "AU37": {
+        "pixels_gt4": 1533,
+        "pixels_gt12": 901,
+        "max_8bit": 174
+      },
+      "AU38_L": {
+        "pixels_gt4": 168,
+        "pixels_gt12": 32,
+        "max_8bit": 60
+      },
+      "AU38_R": {
+        "pixels_gt4": 183,
+        "pixels_gt12": 60,
+        "max_8bit": 85
+      },
+      "AU39_L": {
+        "pixels_gt4": 174,
+        "pixels_gt12": 40,
+        "max_8bit": 50
+      },
+      "AU39_R": {
+        "pixels_gt4": 152,
+        "pixels_gt12": 44,
+        "max_8bit": 72
+      },
+      "AU40": {
+        "pixels_gt4": 1327,
+        "pixels_gt12": 508,
+        "max_8bit": 200
+      },
+      "AU41_L": {
+        "pixels_gt4": 899,
+        "pixels_gt12": 676,
+        "max_8bit": 246
+      },
+      "AU41_R": {
+        "pixels_gt4": 686,
+        "pixels_gt12": 565,
+        "max_8bit": 250
+      },
+      "AU42_L": {
+        "pixels_gt4": 905,
+        "pixels_gt12": 743,
+        "max_8bit": 253
+      },
+      "AU42_R": {
+        "pixels_gt4": 701,
+        "pixels_gt12": 617,
+        "max_8bit": 253
+      },
+      "AU43_L": {
+        "pixels_gt4": 920,
+        "pixels_gt12": 819,
+        "max_8bit": 251
+      },
+      "AU43_R": {
+        "pixels_gt4": 705,
+        "pixels_gt12": 651,
+        "max_8bit": 255
+      },
+      "AU44_L": {
+        "pixels_gt4": 1964,
+        "pixels_gt12": 1304,
+        "max_8bit": 214
+      },
+      "AU44_R": {
+        "pixels_gt4": 1710,
+        "pixels_gt12": 1105,
+        "max_8bit": 209
+      },
+      "AU45": {
+        "pixels_gt4": 1625,
+        "pixels_gt12": 1470,
+        "max_8bit": 255
+      },
+      "AU46_L": {
+        "pixels_gt4": 920,
+        "pixels_gt12": 819,
+        "max_8bit": 251
+      },
+      "AU46_R": {
+        "pixels_gt4": 705,
+        "pixels_gt12": 651,
+        "max_8bit": 255
+      },
+      "FixNoseCheek": {
+        "pixels_gt4": 63,
+        "pixels_gt12": 5,
+        "max_8bit": 22
+      },
+      "FixSmileJaw": {
+        "pixels_gt4": 988,
+        "pixels_gt12": 600,
+        "max_8bit": 107
+      },
+      "JawSideOpposite": {
+        "pixels_gt4": 3981,
+        "pixels_gt12": 1911,
+        "max_8bit": 219
+      },
+      "LookDown": {
+        "pixels_gt4": 1053,
+        "pixels_gt12": 855,
+        "max_8bit": 243
+      },
+      "LookLeft": {
+        "pixels_gt4": 1285,
+        "pixels_gt12": 964,
+        "max_8bit": 218
+      },
+      "LookRight": {
+        "pixels_gt4": 1265,
+        "pixels_gt12": 759,
+        "max_8bit": 225
+      },
+      "LookUp": {
+        "pixels_gt4": 1116,
+        "pixels_gt12": 886,
+        "max_8bit": 255
+      }
+    }
+  }
+}

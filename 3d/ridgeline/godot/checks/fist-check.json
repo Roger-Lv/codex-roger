@@ -1,0 +1,36 @@
+{
+  "CC": {
+    "0.0": {
+      "nail_to_hand_max_mm": 0.16844228957779706,
+      "nail_to_hand_p95_mm": 0.143180168379331,
+      "nail_verts_checked": 810
+    },
+    "0.5": {
+      "nail_to_hand_max_mm": 0.19425938080530614,
+      "nail_to_hand_p95_mm": 0.15041261285659857,
+      "nail_verts_checked": 810
+    },
+    "1.0": {
+      "nail_to_hand_max_mm": 0.22595188056584448,
+      "nail_to_hand_p95_mm": 0.15267331400536932,
+      "nail_verts_checked": 810
+    }
+  },
+  "Roger": {
+    "0.0": {
+      "nail_to_hand_max_mm": 0.16844228957779706,
+      "nail_to_hand_p95_mm": 0.1432100500096567,
+      "nail_verts_checked": 810
+    },
+    "0.5": {
+      "nail_to_hand_max_mm": 0.19424635684117675,
+      "nail_to_hand_p95_mm": 0.15042727391119115,
+      "nail_verts_checked": 810
+    },
+    "1.0": {
+      "nail_to_hand_max_mm": 0.2259628672618419,
+      "nail_to_hand_p95_mm": 0.15268901843228377,
+      "nail_verts_checked": 810
+    }
+  }
+}
