@@ -28,3 +28,7 @@ Q 版使用独立的伙伴目录，可以与原版同时安装。
 | --- | --- | --- |
 | Roger 户外版 | [845 × 1860](./artwork/roger-outdoor.png) | [1536 × 1024](./artwork/roger-outdoor-three-views.png) |
 | Roger 户外 Q版 | [1104 × 1425](./artwork/roger-chibi.png) | [1536 × 1024](./artwork/roger-chibi-three-views.png) |
+
+## CC 与 Roger 的双人 3D 演出
+
+[查看 Godot 演出、动态对照及 Blender 模型](3d/fieldlight/README.md)

@@ -1,0 +1,85 @@
+{
+  "actors": {
+    "CC": {
+      "bone_count": 42,
+      "max_hair_angle": 7.04594087166244,
+      "max_hem_angle": 4.23373465862102,
+      "morphs": [
+        "LookLeft",
+        "LookRight",
+        "LookUp",
+        "LookDown",
+        "BlinkL",
+        "CheekRaiseL",
+        "BlinkR",
+        "CheekRaiseR",
+        "BrowUpL",
+        "BrowKnitL",
+        "BrowUpR",
+        "BrowKnitR",
+        "SmileR",
+        "SmileL",
+        "LipRound",
+        "JawOpen"
+      ],
+      "skeleton_at": "(-0.385, 0.0, 0.0)",
+      "spring_count": 13
+    },
+    "Roger": {
+      "bone_count": 29,
+      "max_hair_angle": 4.93581462449396,
+      "max_hem_angle": 4.23761269045074,
+      "morphs": [
+        "LookLeft",
+        "LookRight",
+        "LookUp",
+        "LookDown",
+        "BlinkL",
+        "CheekRaiseL",
+        "BlinkR",
+        "CheekRaiseR",
+        "BrowUpL",
+        "BrowUpR",
+        "BrowKnitR",
+        "BrowKnitL",
+        "SmileR",
+        "SmileL",
+        "LipRound",
+        "JawOpen"
+      ],
+      "skeleton_at": "(0.385, 0.0, 0.0)",
+      "spring_count": 10
+    }
+  },
+  "backend": "metal",
+  "cpu_render_ms": {
+    "mean": 0.349069029208848,
+    "median": 0.352999985218048,
+    "p95": 0.591000020503998
+  },
+  "draw_calls": {
+    "mean": 55.8320097739768,
+    "median": 59.0,
+    "p95": 72.0
+  },
+  "dynamics": true,
+  "engine": "4.6.3-stable (official)",
+  "fps": 116.991964360117,
+  "frame_ms": {
+    "mean": 8.54759560171044,
+    "median": 8.015,
+    "p95": 16.667
+  },
+  "gpu": "Apple M4 (Apple9)",
+  "gpu_ms": {
+    "mean": 0.0,
+    "median": 0.0,
+    "p95": 0.0
+  },
+  "renderer": "forward_plus",
+  "samples": 1637,
+  "screen_texture": "(1280.0, 720.0)",
+  "viewport": "(1280.0, 720.0)",
+  "warmup_s": 3,
+  "window_s": 14
+}

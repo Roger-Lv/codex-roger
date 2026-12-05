@@ -1,0 +1,181 @@
+{
+  "CC": {
+    "bones": 42,
+    "native_mesh_objects": 117,
+    "shapes": [
+      "BlinkL",
+      "BlinkR",
+      "BrowKnitL",
+      "BrowKnitR",
+      "BrowUpL",
+      "BrowUpR",
+      "CheekRaiseL",
+      "CheekRaiseR",
+      "JawOpen",
+      "LipRound",
+      "LookDown",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "SmileL",
+      "SmileR"
+    ],
+    "sampled_controls": {
+      "1": {
+        "JawOpen": 0.007,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.102
+      },
+      "46": {
+        "JawOpen": 0.008,
+        "BlinkL": 0.968,
+        "BlinkR": 0.992,
+        "SmileL": 0.087
+      },
+      "128": {
+        "JawOpen": 0.405,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.672
+      },
+      "176": {
+        "JawOpen": 0.015,
+        "BlinkL": 0.969,
+        "BlinkR": 0.99,
+        "SmileL": 0.597
+      },
+      "230": {
+        "JawOpen": 0.014,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.239
+      },
+      "258": {
+        "JawOpen": 0.013,
+        "BlinkL": 0.94,
+        "BlinkR": 0.956,
+        "SmileL": 0.249
+      },
+      "307": {
+        "JawOpen": 0.01,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.421
+      },
+      "421": {
+        "JawOpen": 0.007,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.382
+      }
+    },
+    "weighted_dynamic_vertices_by_group": {
+      "Hair_L_1": 15935,
+      "Hair_L_2": 7551,
+      "Hair_L_3": 1011,
+      "Hair_R_1": 26215,
+      "Hair_R_2": 21168,
+      "Hair_R_3": 8674,
+      "Hair_Back_1": 12728,
+      "Hair_Back_2": 14569,
+      "Hair_Back_3": 12462,
+      "Hem_Front": 2238,
+      "Hem_Back": 1135,
+      "Hem_L": 1323,
+      "Hem_R": 1321
+    }
+  },
+  "Roger": {
+    "bones": 29,
+    "native_mesh_objects": 128,
+    "shapes": [
+      "BlinkL",
+      "BlinkR",
+      "BrowKnitL",
+      "BrowKnitR",
+      "BrowUpL",
+      "BrowUpR",
+      "CheekRaiseL",
+      "CheekRaiseR",
+      "JawOpen",
+      "LipRound",
+      "LookDown",
+      "LookLeft",
+      "LookRight",
+      "LookUp",
+      "SmileL",
+      "SmileR"
+    ],
+    "sampled_controls": {
+      "1": {
+        "JawOpen": 0.01,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.051
+      },
+      "46": {
+        "JawOpen": 0.01,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.059
+      },
+      "128": {
+        "JawOpen": 0.012,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.247
+      },
+      "176": {
+        "JawOpen": 0.013,
+        "BlinkL": 0.014,
+        "BlinkR": 0.014,
+        "SmileL": 0.443
+      },
+      "230": {
+        "JawOpen": 0.014,
+        "BlinkL": 0.957,
+        "BlinkR": 0.975,
+        "SmileL": 0.306
+      },
+      "258": {
+        "JawOpen": 0.33,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.448
+      },
+      "307": {
+        "JawOpen": 0.014,
+        "BlinkL": 0.972,
+        "BlinkR": 0.996,
+        "SmileL": 0.558
+      },
+      "421": {
+        "JawOpen": 0.008,
+        "BlinkL": 0.0,
+        "BlinkR": 0.0,
+        "SmileL": 0.204
+      }
+    },
+    "weighted_dynamic_vertices_by_group": {
+      "Hair_L_1": 3002,
+      "Hair_L_2": 1677,
+      "Hair_L_3": 416,
+      "Hair_R_1": 3006,
+      "Hair_R_2": 1654,
+      "Hair_R_3": 416,
+      "Hem_Front": 1963,
+      "Hem_Back": 1343,
+      "Hem_L": 1361,
+      "Hem_R": 1387
+    }
+  },
+  "unpacked_used_file_images": [],
+  "cameras": [
+    "Arrival",
+    "Two shot",
+    "CC greets",
+    "Roger answers",
+    "Return"
+  ]
+}
